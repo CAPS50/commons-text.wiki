@@ -14,12 +14,12 @@ It provides additions to the standard JDK's text handling. It has, amongst other
 **what are the technologies involved (programming languages, libraries, desktop vs web based, etc.)?**
 
 * java
-** it can be used both server side or in desktop, java runs everywhere
+* * it can be used both server side or in desktop, java runs everywhere
 * libs: 
-** org.apache.commons
-** org.junit.jupiter
-** org.junit.platform
-** org.assertj 
+* * org.apache.commons
+* * org.junit.jupiter
+* * org.junit.platform
+* * org.assertj 
 
 **is the project in a development phase or maintenance/evolution phase? **
 
