@@ -35,3 +35,6 @@ https://github.com/apache/commons-text/pull/104
 
 ## TEXT-86
 * https://issues.apache.org/jira/projects/TEXT/issues/TEXT-86
+
+## TEXT-152
+https://issues.apache.org/jira/browse/TEXT-152
