@@ -38,16 +38,16 @@ https://github.com/apache/commons-text/pull/104
 
 ### Description
 
-TEXT-86 is an issue requesting a feature for the StringBuilder Class. Objects of this type contain methods to replace a String for a String and a char for a char. However, and as pointed out by Jira user David Mollitor, there was no method to replace a char for a String object in the StringBuilder attribute. This method would be useful for escaping individual characters.
+TEXT-86 is an issue requesting a feature for the StrBuilder Class. Objects of this type contain methods to replace a String for a String and a char for a char. However, and as pointed out by Jira user David Mollitor, there was no method to replace a char for a String object in the StrBuilder buffer attribute. This method would be useful for escaping individual characters.
 For example: 
-`StringBuilder strb = new Stringbuilder ("'a'");`
+`StrBuilder strb = new StrBuilder ("'a'");`
 `strb.replaceAll("'","//'");`
 
 
 **Given** that I'm a user of the apache commons-text library 
-**And** I want to use the method replaceAll(char, String) for my StringBuilder object
+**And** I want to use the method replaceAll(char, String) for my StrBuilder object
 **And** my original string is "test"
-**And** I want to change the 't' char for 'th' String
+**And** I want to change the 't' char for the "th" String
 **When** I call method strb.replaceAll('t',"th")
 **Then** I see that the resulting String is "thesth"
 
