@@ -55,7 +55,7 @@ For example:
 
 the files involved are:
 * org.apache.commons.text.StrBuilder (commons-text/src/main/java/org/apache/commons/text/StrBuilder.java)
-* * org.apache.commons.text.StrBuilderTest(/Users/c/Documents/code/github/commons-text/src/test/java/org/apache/commons/text/StrBuilderTest.java)
+* org.apache.commons.text.StrBuilderTest(/Users/c/Documents/code/github/commons-text/src/test/java/org/apache/commons/text/StrBuilderTest.java)
 
 ### UML diagram
 TODO
