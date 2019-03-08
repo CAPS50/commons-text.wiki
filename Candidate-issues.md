@@ -7,13 +7,13 @@
 
 TEXT-111 is an issue about a bug when using the WordUtils.wrap with a regex pattern that would create a matched text with 0 length, that can easily happen when using lookaheads or lookbehinds. The problem was that in that case the substitution was not being properly made. The person that did create the issue did provide the basis for a unit test.
 
-**Given** that I'm a user of the apache commons-text library 
-**And** I want to use the method WordUtils.wrap with the regex that has a lookahead (like (?=d) for example) 
-**And** my original string is "abcdef"
-**And** the wrapLength of 2
-**And** the wrapLongWords is ste to false
-**When** I execute that code and print the result
-**Then** I see that the resulting String is "abc\ndef"
+**Given** that I'm a user of the apache commons-text library <br />
+**And** I want to use the method WordUtils.wrap with the regex that has a lookahead (like (?=d) for example) <br />
+**And** my original string is "abcdef"<br />
+**And** the wrapLength of 2<br />
+**And** the wrapLongWords is ste to false<br />
+**When** I execute that code and print the result<br />
+**Then** I see that the resulting String is "abc\ndef"<br />
 
 ### source code files
 
@@ -44,12 +44,12 @@ For example:
 `strb.replaceAll("'","//'");`
 
 
-**Given** that I'm a user of the apache commons-text library 
-**And** I want to use the method replaceAll(char, String) for my StrBuilder object
-**And** my original string is "test"
-**And** I want to change the 't' char for the "th" String
-**When** I call method strb.replaceAll('t',"th")
-**Then** I see that the resulting String is "thesth"
+**Given** that I'm a user of the apache commons-text library <br />
+**And** I want to use the method replaceAll(char, String) for my StrBuilder object<br />
+**And** my original string is "test"<br />
+**And** I want to change the 't' char for the "th" String<br />
+**When** I call method strb.replaceAll('t',"th")<br />
+**Then** I see that the resulting String is "thesth"<br />
 
 ### source code files
 
