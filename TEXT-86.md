@@ -1,4 +1,5 @@
-**## Issue Description and Requirements**
+## **Issue Description and Requirements**
+
 TEXT-86 is an issue requesting a feature for the StrBuilder Class. This class builds a String from constituent parts, providing a more flexible API than Java’s native StringBuffer class, with its differences consisting mostly of additional String appending methods, replacing methods and with its subclasses directly having access to the character array. 
 
 Objects of this type contain methods to replace a String for a String and a char for a char. However, and as pointed out by Jira user David Mollitor, there was no method to replace a char for a String object in the StrBuilder buffer attribute. This method would be useful for escaping individual characters. For example: StrBuilder strb = new StrBuilder ("'a'"); strb.replaceAll("'","//'");
@@ -11,7 +12,7 @@ Objects of this type contain methods to replace a String for a String and a char
 **Then **I see that the resulting String is "thesth"
 
 
-**## Changes to the Source Code Files**
+## **Changes to the Source Code Files**
 
 The fix had changing effects on the classes StrBuilder.java and the consequent unit test class StrBuilderTest.java.
 The fix could be done with a single method, however, given its complexity, it was decided for it to be partitioned into a main method, plus four auxiliary ones.
