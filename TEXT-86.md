@@ -19,8 +19,8 @@ The fix could be done with a single method, however, given its complexity, it wa
 At the final stage (after refactorings), the method had the following structure:
 
 
-
-
+## **Final Diff**
+![Main method (without auxiliary)](https://i.imgur.com/iQ8H9nX.png)
 
 
 
