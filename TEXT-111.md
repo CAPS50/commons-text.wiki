@@ -26,14 +26,15 @@ the files involved are:
     org.apache.commons.text.WordUtils (commons-text/src/main/java/org/apache/commons/text/WordUtils.java)
     org.apache.commons.text.WordUtilsTest (/Users/c/Documents/code/github/commons-text/src/test/java/org/apache/commons/text/WordUtilsTest.java)
 
-## UML diagram
+## UML Diagram
 
 TODO
 
-## fix
+## FIX
 
 The code was failing when the regex match object was of length of 0, so we keep track of the regex match object and correct the offset at the end if the match is of length 0.
-PULL Request
+
+## PULL Request
 
 https://github.com/apache/commons-text/pull/104
 
