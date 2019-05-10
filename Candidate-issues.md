@@ -7,36 +7,9 @@
 
 ## TEXT-86
 * https://issues.apache.org/jira/projects/TEXT/issues/TEXT-86
+<br>
+<br>
 
-### Description
-
-TEXT-86 is an issue requesting a feature for the StrBuilder Class. Objects of this type contain methods to replace a String for a String and a char for a char. However, and as pointed out by Jira user David Mollitor, there was no method to replace a char for a String object in the StrBuilder buffer attribute. This method would be useful for escaping individual characters.
-For example: 
-`StrBuilder strb = new StrBuilder ("'a'");`
-`strb.replaceAll("'","//'");`
-
-
-**Given** that I'm a user of the apache commons-text library <br />
-**And** I want to use the method replaceAll(char, String) for my StrBuilder object<br />
-**And** my original string is "test"<br />
-**And** I want to change the 't' char for the "th" String<br />
-**When** I call method strb.replaceAll('t',"th")<br />
-**Then** I see that the resulting String is "thesth"<br />
-
-### source code files
-
-the files involved are:
-* org.apache.commons.text.StrBuilder (commons-text/src/main/java/org/apache/commons/text/StrBuilder.java)
-* org.apache.commons.text.StrBuilderTest(/Users/c/Documents/code/github/commons-text/src/test/java/org/apache/commons/text/StrBuilderTest.java)
-
-### UML diagram
-TODO
-
-### fix 
-The method was successfully implemented and tested according to the guildelines established in the project's main page (https://github.com/apache/commons-text), passing its static analysis.
-
-### PULL Request
-https://github.com/apache/commons-text/pull/106
 
 ## TEXT-152
 https://issues.apache.org/jira/browse/TEXT-152
