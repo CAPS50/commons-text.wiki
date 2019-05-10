@@ -7,15 +7,7 @@
 
 TEXT-111 is an issue about a bug when using the WordUtils.wrap with a regex pattern that would create a matched text with 0 length, that can easily happen when using lookaheads or lookbehinds. The problem was that in that case the substitution was not being properly made. The person that did create the issue did provide the basis for a unit test.
 
-**Given** that I'm a user of the apache commons-text library <br />
-**And** I want to use the method WordUtils.wrap with the regex that has a lookahead (like (?=d) for example) <br />
-**And** my original string is "abcdef"<br />
-**And** the wrapLength of 2<br />
-**And** the wrapLongWords is ste to false<br />
-**When** I execute that code and print the result<br />
-**Then** I see that the resulting String is "abc\ndef"<br />
 
-### source code files
 
 the files involved are:
 * org.apache.commons.text.WordUtils (commons-text/src/main/java/org/apache/commons/text/WordUtils.java)
