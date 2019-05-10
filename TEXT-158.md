@@ -30,7 +30,14 @@ Methods `apply` in JaccardSimilarity and JaccardDistance returned wrong value fo
 
 ## UML Diagram
 
+The Jaccard similarity coefficient (originally given the French name coefficient de communauté by Paul Jaccard), is a statistic used for gauging the similarity and diversity of sample sets, in our case of strings. The Jaccard is defined as the size of the intersection divided by the size of the union of the sample sets:
 
+![Wiki](https://github.com/milaKisialiova/les-image/blob/master/ces/TEXT-158-3.PNG)
+
+For Jaccard similarity:
+![Activity Diagram](https://github.com/milaKisialiova/les-image/blob/master/ces/TEXT-158-4.png)
+
+For Jaccard distance calculate (1 / similarity)
 
 ## PULL Request
 
