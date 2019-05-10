@@ -32,10 +32,15 @@ At the final stage (after refactorings), the method had the following structure:
 
 Auxiliary methods:
 
+![](https://i.imgur.com/x9QuXEE.jpg)
 **countCharOccurrence**: This method scans the (unchanged) buffer and counts the number of times the desired char (search parameter) appears in the String of the buffer. The char occurrence will be an int, which will be used to calculate the new, longer buffer.
 
+
+![](https://i.imgur.com/cpsR31A.jpg)
 **shiftBufferForString**: Given the auxiliary buffer and the length of the String to be switched by the char, the method shifts the buffer in the length of the string, creating string.length -1 spaces for the insertion of the string, keeping the remaining characters in buffer unchanged
 
+![](https://i.imgur.com/QLSE9Ve.jpg)
 **replaceCharForString**: Now that the buffer has the necessary spaces to replace the char by the String, this final method does that final replacing, giving the buffer its final shape. 
 
+![](https://i.imgur.com/FmCUydw.jpg)
 **trimBuffer**: The buffer object in the StrBuilder Class has a fixed size, with several empty positions, which for the sake of allocating space between the char array for a String introduction have to be removed (This presents no side effects to the normal behavior of the class’ operations)
