@@ -27,7 +27,7 @@ assertThat(WordUtils.wrap("abcdef", 2, "\n", false, "(?=d)")).isEqualTo("abc\nde
 
 ## UML Diagram
 
-TODO
+![TEXT-111-Diagram](https://raw.githubusercontent.com/CAPS50/MESW-CES-docs-images/master/TEXT-111-diagram.png?token=AK2N2TS5QDFXSXFCXI6P5I2434EGS)
 
 ## FIX
 
