@@ -12,10 +12,14 @@
 
 
 ## TEXT-152
-https://issues.apache.org/jira/browse/TEXT-152
+* https://issues.apache.org/jira/browse/TEXT-152
+<br>
+<br>
 
 
 ## TEXT-158
+* https://issues.apache.org/jira/projects/TEXT/issues/TEXT-158
+<br>
+<br>
 
-https://issues.apache.org/jira/projects/TEXT/issues/TEXT-158
 
