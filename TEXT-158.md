@@ -27,7 +27,7 @@ double d = new JaccardDistance().apply("", ""); //returns 1, but should return 0
 
 Methods `apply` in JaccardSimilarity and JaccardDistance returned wrong value for the case of empty strings. Now it's correct. Unit tests were changed in order to check right method behavior.
 
-https://github.com/milaKisialiova/les-image/blob/master/ces/TEXT-158-1.png
+
 ## UML Diagram
 
 
