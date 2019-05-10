@@ -26,7 +26,7 @@ the files involved are:
     org.apache.commons.text.WordUtils (commons-text/src/main/java/org/apache/commons/text/WordUtils.java)
     org.apache.commons.text.WordUtilsTest (/Users/c/Documents/code/github/commons-text/src/test/java/org/apache/commons/text/WordUtilsTest.java)
 
-UML diagram
+## UML diagram
 
 TODO
 fix
