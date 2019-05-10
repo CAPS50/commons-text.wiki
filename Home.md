@@ -1,3 +1,9 @@
+# Apache Commons-Text
+
+## What is Apache Commons-Text
+Apache Commons Text is a library focused on algorithms working on strings. 
+It provides additions to the standard JDK's text handling.
+
 ## How alive is the project?
 
  quite alive, last change was Wed, 27 Feb 2019
