@@ -29,7 +29,8 @@ the files involved are:
 ## UML diagram
 
 TODO
-fix
+
+## fix
 
 The code was failing when the regex match object was of length of 0, so we keep track of the regex match object and correct the offset at the end if the match is of length 0.
 PULL Request
