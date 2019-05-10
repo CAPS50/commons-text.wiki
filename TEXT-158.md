@@ -48,4 +48,4 @@ Test:
 
 ## Result
 
-However at some moment fix was accepted by team and merged into master, later changes made to satisfy reviewers comments were ignored.
+However at some moment fix was accepted by team and merged into master, later changes, made to satisfy reviewers comments, were ignored.
