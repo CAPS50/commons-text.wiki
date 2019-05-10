@@ -54,6 +54,8 @@ Auxiliary methods:
 
 ## **UML**
 StrBuilder class offers many replace methods. The following use case diagram shows in blue the replace methods previously available in the StrBuilder class, and the new method added in yellow.
+
+
 ![](https://i.imgur.com/uMJt4YC.png) 
 
 ## **Merge Request**
