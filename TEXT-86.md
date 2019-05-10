@@ -50,3 +50,9 @@ Auxiliary methods:
 
 **trimBuffer**: The buffer object in the StrBuilder Class has a fixed size, with several empty positions, which for the sake of allocating space between the char array for a String introduction have to be removed (This presents no side effects to the normal behavior of the class’ operations)
 ![](https://i.imgur.com/FmCUydw.jpg)
+
+
+## **Activity Diagram**
+
+**Merge Request**
+As of now, the merge request for this issue is still pending in the Apache page, with discussions on whether it is useful or not to augment deprecated classes. This raises the question: If deprecated (but still used) classes are not supposed to be augmented, why accept Jira issue submissions for them?
