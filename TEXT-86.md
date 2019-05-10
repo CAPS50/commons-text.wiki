@@ -52,7 +52,9 @@ Auxiliary methods:
 ![](https://i.imgur.com/FmCUydw.jpg)
 
 
-## **Activity Diagram**
+## **UML**
+StrBuilder class offers many replace methods. The following use case diagram shows in blue the replace methods previously available in the StrBuilder class, and the new method added in yellow.
+![](https://i.imgur.com/uMJt4YC.png) 
 
-**Merge Request**
+## **Merge Request**
 As of now, the merge request for this issue is still pending in the Apache page, with discussions on whether it is useful or not to augment deprecated classes. This raises the question: If deprecated (but still used) classes are not supposed to be augmented, why accept Jira issue submissions for them?
