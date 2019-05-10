@@ -38,7 +38,7 @@ Auxiliary methods:
 
 
 
-**shiftBufferForString**: Given the auxiliary buffer and the length of the String to be switched by the char, the method shifts the buffer in the length of the string, creating string.length -1 spaces for the insertion of the string, keeping the remaining characters in buffer unchanged
+**shiftBufferForString**: Given the auxiliary buffer and the length of the String to switch the char, the method shifts the buffer in the length of the string, creating string.length -1 spaces for the insertion of the string, keeping the remaining characters in buffer unchanged
 
 ![](https://i.imgur.com/cpsR31A.jpg)
 
