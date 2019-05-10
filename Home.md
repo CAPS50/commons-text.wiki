@@ -6,6 +6,11 @@ It provides additions to the standard JDK's text handling.
 
 ## How alive is the project?
 
+![commits over time](https://raw.githubusercontent.com/CAPS50/commons-text/17c47c995d02f8a639b9ccfa4f73fb3d47cd4517/Captura%20de%20ecra%CC%83%202019-05-10%2C%20a%CC%80s%2016.30.49.png)
+
+
+![commits over time](https://raw.githubusercontent.com/CAPS50/commons-text/17c47c995d02f8a639b9ccfa4f73fb3d47cd4517/Captura%20de%20ecra%CC%83%202019-05-10%2C%20a%CC%80s%2016.32.08.png)
+
  quite alive, last change was Wed, 27 Feb 2019
 
 ## how important is it?
