@@ -12,16 +12,15 @@ assertThat(WordUtils.wrap("abcdef", 2, "\n", false, "(?=d)")).isEqualTo("abc\nde
 // produces "abc\nef" instead
 ```
 
-Given that I'm a user of the apache commons-text library
-And I want to use the method WordUtils.wrap with the regex that has a lookahead (like (?=d) for example)
-And my original string is "abcdef"
-And the wrapLength of 2
-And the wrapLongWords is ste to false
-When I execute that code and print the result
-Then I see that the resulting String is "abc\ndef"
-source code files
+**Given** that I'm a user of the apache commons-text library <br />
+**And** I want to use the method WordUtils.wrap with the regex that has a lookahead (like (?=d) for example) <br />
+**And** my original string is "abcdef"<br />
+**And** the wrapLength of 2<br />
+**And** the wrapLongWords is ste to false<br />
+**When** I execute that code and print the result<br />
+**Then** I see that the resulting String is "abc\ndef"<br />
 
-the files involved are:
+### source code files
 
     org.apache.commons.text.WordUtils (commons-text/src/main/java/org/apache/commons/text/WordUtils.java)
     org.apache.commons.text.WordUtilsTest (/Users/c/Documents/code/github/commons-text/src/test/java/org/apache/commons/text/WordUtilsTest.java)
